@@ -1,0 +1,48 @@
+.form{
+    background-color: aqua;
+    position: relative;
+    width: 600px;
+    height: 150px;
+    border: 3px solid black;
+    border-radius: 10px;
+    left: 250px;
+}
+.name{
+    background-color: beige;
+    position: relative;
+    left: 5px;
+    height: 30px;
+    border-radius: 5px;
+}
+.salary{
+        background-color: beige;
+      position: relative;
+    left: 8px;
+    height: 30px;
+    border-radius: 5px;
+}
+.num{
+        background-color: beige;
+      position: relative;
+    left: 11px;
+    height: 30px;
+    border-radius: 5px;
+}
+.add{
+       background-color: beige;
+      position: relative;
+    left: 3px;
+    height: 30px;
+    border-radius: 5px;
+}
+.heading{
+    border: 3px solid black;
+    position: relative;
+    width: fit-content;
+    left: 40%;
+    background-color: aquamarine;
+    border-radius: 4px;
+}
+.add:hover{
+    background-color:rgb(63, 210, 34);
+}
